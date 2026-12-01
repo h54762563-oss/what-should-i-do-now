@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "وش أسوي الآن؟",
+  "short_name": "وش أسوي؟",
+  "description": "كل لحظة تستحق فكرة جديدة.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html#home",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f7f2",
+  "theme_color": "#f7f7f2",
+  "orientation": "any",
+  "icons": [
+    { "src": "./assets/icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

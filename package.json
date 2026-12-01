@@ -1,0 +1,6 @@
+{
+  "name": "what-should-i-do-now",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test" }
+}

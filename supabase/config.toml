@@ -1,0 +1,9 @@
+[functions.auth-with-username]
+# This function authenticates credentials itself and must accept public requests.
+verify_jwt = false
+
+[functions.admin-users]
+verify_jwt = true
+
+[functions.delete-account]
+verify_jwt = true
